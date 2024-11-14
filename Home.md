@@ -18,4 +18,4 @@ The application's infrastructure is managed using Terraform and Ansible, ensurin
 
 ## Getting Started
 
-To get started with the Shopping App, please refer to the **Developer Setup Guide** for detailed instructions on setting up your local environment and deploying the application.
+To get started with the Shopping App, please refer to the **[Developer Setup Guide](https://github.com/marco3211/shopping-app/wiki/Developer-Setup-Guide-for-Infrastructure)** for detailed instructions on setting up your local environment and deploying the application.
